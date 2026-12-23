@@ -16,9 +16,17 @@ COPY ~JA#BGT_AdvPack/Tenya2/JA#C03.ARE~ ~override~
 
 
 COPY ~JA#BGT_AdvPack/Tenya2/JA#SUTY1.CRE~ ~override~
+	SAY NAME1 @2126
+	SAY NAME2 @2126
 COPY ~JA#BGT_AdvPack/Tenya2/JA#SUTY2.CRE~ ~override~
+	SAY NAME1 @2127
+	SAY NAME2 @2127
 COPY ~JA#BGT_AdvPack/Tenya2/JA#SUTY3.CRE~ ~override~
+	SAY NAME1 @2126
+	SAY NAME2 @2126
 COPY ~JA#BGT_AdvPack/Tenya2/JA#SUTY4.CRE~ ~override~
+	SAY NAME1 @2127
+	SAY NAME2 @2127
 COPY ~JA#BGT_AdvPack/Tenya2/JA#CTENY.BAM~ ~override~
 COPY ~JA#BGT_AdvPack/Tenya2/JA#TENYA.BAM~ ~override~
 COPY ~JA#BGT_AdvPack/Tenya2/JA#TENYA.ITM~ ~override~
